@@ -1,0 +1,627 @@
+[
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-04 20:16:43"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:00:19"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:00:22"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:00:23"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:00:25"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:00:44"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:03:43"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:32:03"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:32:24"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:42:35"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:42:41"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:42:52"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:43:17"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:43:21"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:43:23"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:43:26"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:52:46"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:53:06"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:53:19"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:53:28"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:55:01"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:55:10"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:55:22"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:57:21"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:57:22"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:57:23"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 00:58:00"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 00:58:05"
+    },
+    {
+        "user": "DHARSHINI",
+        "charge": 1,
+        "time": "2026-05-05 01:00:57"
+    },
+    {
+        "user": "DHARSHINI",
+        "charge": 0,
+        "time": "2026-05-05 01:01:05"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 01:01:57"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 01:01:59"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "charge": 0,
+        "time": "2026-05-05 01:08:55"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 01:09:04"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 01:09:34"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "charge": 0,
+        "time": "2026-05-05 01:17:16"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "charge": 0,
+        "time": "2026-05-05 01:17:18"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 01:17:24"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 01:17:52"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 01:24:11"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 01:24:15"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "charge": 1,
+        "time": "2026-05-05 01:24:42"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "charge": 0,
+        "time": "2026-05-05 01:24:46"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:28:04"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": false,
+        "time": "2026-05-05 01:30:25"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": false,
+        "time": "2026-05-05 01:30:44"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": false,
+        "time": "2026-05-05 01:32:58"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": false,
+        "time": "2026-05-05 01:33:28"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": false,
+        "time": "2026-05-05 01:33:35"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": false,
+        "time": "2026-05-05 01:33:39"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:35:03"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:35:09"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:35:12"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:35:14"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:35:18"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:35:20"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:35"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:39"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:39:39"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:40"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:39:41"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:44"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:39:45"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:46"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:50"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:53"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:39:56"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:39:58"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:40:14"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:40:21"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:40:31"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:40:40"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:43:07"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:43:09"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:43:11"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:49:49"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:49:57"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:50:21"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:50:25"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:50:56"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:50:58"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:51:46"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:53:20"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:53:25"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:54:09"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:54:12"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:57:33"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 01:57:43"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 01:58:02"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": false,
+        "time": "2026-05-05 21:40:07"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": false,
+        "time": "2026-05-05 21:40:10"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": false,
+        "time": "2026-05-05 21:40:12"
+    },
+    {
+        "user": "DHARSHAN",
+        "charge": false,
+        "time": "2026-05-05 21:40:24"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "charge": false,
+        "time": "2026-05-05 21:40:32"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "charge": false,
+        "time": "2026-05-05 21:40:36"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "charge": false,
+        "time": "2026-05-05 21:40:37"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:07:50"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:07:56"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:08:06"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:08:08"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:08:41"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:08:46"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:08:48"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:21:51"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:22:17"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:51:09"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:51:15"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "relay": 0,
+        "time": "2026-05-05 22:51:28"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "relay": 0,
+        "time": "2026-05-05 22:51:31"
+    },
+    {
+        "user": "UNAUTHORIZED",
+        "relay": 0,
+        "time": "2026-05-05 22:51:33"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:51:42"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:52:13"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:52:19"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:52:26"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:52:44"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:52:52"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:52:55"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:53:01"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:53:05"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:57:55"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:57:59"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 22:58:06"
+    },
+    {
+        "user": "SUDHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 22:58:11"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 1,
+        "time": "2026-05-05 23:02:51"
+    },
+    {
+        "user": "DHARSHAN",
+        "relay": 0,
+        "time": "2026-05-05 23:02:55"
+    }
+]

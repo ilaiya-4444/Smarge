@@ -1,0 +1,9 @@
+{
+  "name": "smarge-dashboard-root",
+  "private": true,
+  "scripts": {
+    "install-all": "cd ev-dashboard && npm install",
+    "build": "cd ev-dashboard && npm run build",
+    "dev": "cd ev-dashboard && npm run dev"
+  }
+}

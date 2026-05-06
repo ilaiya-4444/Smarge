@@ -1,0 +1,8 @@
+[build]
+  command = "cd ev-dashboard && npm install && npm run build"
+  publish = "ev-dashboard/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
